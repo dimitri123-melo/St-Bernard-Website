@@ -1,0 +1,242 @@
+/*
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/ Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 140 30% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 140 30% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 30% 20%;
+
+    /* Green Citron - Campus Primary Color *
+    --primary: 75 65% 45%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Deep Green Accent *
+    --accent: 145 60% 35%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Light Citron Highlight *
+    --citron-light: 75 70% 65%;
+    --citron-light-foreground: 140 30% 20%;
+
+    /* Soft Gray for Secondary Elements *
+    --secondary: 80 15% 96%;
+    --secondary-foreground: 140 30% 20%;
+
+    --muted: 80 15% 95%;
+    --muted-foreground: 140 15% 45%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 80 20% 88%;
+    --input: 80 20% 90%;
+    --ring: 75 65% 45%;
+
+    --radius: 0.5rem;
+
+    /* Hero Gradient - Green Citron *
+    --hero-gradient: linear-gradient(135deg, hsl(115, 74%, 70%), hsl(145, 63%, 43%));
+    
+    /* Subtle Background Pattern *
+    --pattern-bg: repeating-linear-gradient(
+      45deg,
+      hsl(80 30% 98%),
+      hsl(80 30% 98%) 10px,
+      hsl(75 20% 99%) 10px,
+      hsl(75 20% 99%) 20px
+    );
+  }
+
+  .dark {
+    --background: 140 30% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 140 25% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 140 25% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 75 60% 55%;
+    --primary-foreground: 140 30% 10%;
+
+    --accent: 145 55% 45%;
+    --accent-foreground: 0 0% 100%;
+    
+    --citron-light: 75 65% 70%;
+    --citron-light-foreground: 140 30% 10%;
+
+    --secondary: 140 20% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 140 20% 15%;
+    --muted-foreground: 140 10% 65%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 20% 20%;
+    --input: 140 20% 20%;
+    --ring: 75 60% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-semibold;
+  }
+}
+
+@layer utilities {
+  .hero-gradient {
+    background: var(--hero-gradient);
+  }
+  
+  .pattern-bg {
+    background: var(--pattern-bg);
+  }
+}
+*/
+
+
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Natural Soft Green Design System (all colors in HSL) */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 130 25% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 130 25% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 130 25% 20%;
+
+    /* Primary Natural Green */
+    --primary: 120 40% 55%; /* softer green */
+    --primary-foreground: 0 0% 100%;
+    
+    /* Accent Green */
+    --accent: 140 35% 50%; /* deeper, but soft */
+    --accent-foreground: 0 0% 100%;
+    
+    /* Light Green Highlight */
+    --citron-light: 120 30% 75%; /* soft light green */
+    --citron-light-foreground: 130 25% 20%;
+
+    /* Soft Gray for Secondary Elements */
+    --secondary: 120 12% 95%;
+    --secondary-foreground: 130 25% 20%;
+
+    --muted: 120 12% 94%;
+    --muted-foreground: 130 15% 45%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 15% 88%;
+    --input: 120 15% 92%;
+    --ring: 120 40% 55%;
+
+    --radius: 0.5rem;
+
+    /* Hero Gradient – Natural Green */
+    --hero-gradient: linear-gradient(
+      135deg, 
+      hsl(120, 40%, 75%), 
+      hsl(140, 35%, 50%)
+    );
+    
+    /* Subtle Background Pattern */
+    --pattern-bg: repeating-linear-gradient(
+      45deg,
+      hsl(120 20% 98%),
+      hsl(120 20% 98%) 10px,
+      hsl(120 15% 99%) 10px,
+      hsl(120 15% 99%) 20px
+    );
+  }
+
+  .dark {
+    --background: 130 25% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 130 20% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 130 20% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 120 35% 65%;
+    --primary-foreground: 130 25% 10%;
+
+    --accent: 140 30% 55%;
+    --accent-foreground: 0 0% 100%;
+    
+    --citron-light: 120 25% 70%;
+    --citron-light-foreground: 130 25% 10%;
+
+    --secondary: 130 18% 18%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 130 18% 18%;
+    --muted-foreground: 130 10% 65%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 130 20% 22%;
+    --input: 130 20% 22%;
+    --ring: 120 35% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-semibold;
+  }
+}
+
+@layer utilities {
+  .hero-gradient {
+    background: var(--hero-gradient);
+  }
+  
+  .pattern-bg {
+    background: var(--pattern-bg);
+  }
+}
